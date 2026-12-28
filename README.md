@@ -1,4 +1,4 @@
-![Sword Art Online Re: Hollow Fragment — Tradução PT-BR](imagens/banner.png)
+![Sword Art Online Re: Hollow Fragment — Tradução PT-BR](imagens/banner_v2.png)
 
 # ⚔️ Sword Art Online Re: Hollow Fragment (PC) — Tradução PT-BR
 
@@ -64,43 +64,65 @@ São mais de 88 mil textos.
 
 ## 💿 O que você precisa
 
-Você precisa da sua **própria cópia** do **Sword Art Online Re: Hollow Fragment** para **PC (Steam)**. **Este projeto
-não distribui o jogo.**
+Você precisa da sua **própria cópia** do **Sword Art Online Re: Hollow Fragment** para **PC (Steam)**. **Este projeto não
+distribui o jogo.**
+
+- Pelo menos **1,5 GB livres** no disco do jogo durante a instalação. Depois ela ocupa uns 250 MB.
+
+Feita e testada no Windows, na compilação **3037448** da Steam (versão **1.0.28** do jogo). No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
+**ainda não foi testado**.
 
 ## 💾 Instalação
 
-Feche o jogo antes.
+**🖥️ Windows**
 
-1. Baixe o zip na página de [Releases](../../releases/latest) e descompacte.
-2. Abra o programa de instalação que vem no zip (no Linux ou Steam Deck, o script `.sh`).
-3. O programa acha o jogo sozinho na Steam. Se não achar, ele pede a pasta do jogo (na Steam: botão direito no jogo →
-   *Gerenciar* → *Explorar arquivos locais*).
-4. Escolha **1 - Instalar a tradução**. O programa confere os arquivos do jogo, guarda uma cópia dos originais e instala
-   a tradução.
-5. Jogue com o idioma do jogo em **inglês**. A tradução entra no lugar do inglês.
+1. **Feche o jogo.**
+2. Baixe o zip e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo.
+3. Abra o `Instalar (Windows)`. O Windows pode mostrar "O Windows protegeu o computador": clique em **Mais informações** e
+   em **Executar assim mesmo**.
+4. O instalador procura o jogo da Steam sozinho. Se não achar, ele abre uma janela para você escolher a pasta: na Steam, botão
+   direito no jogo → *Gerenciar* → *Explorar arquivos locais* mostra onde ela fica.
+5. Escolha **1** e espere a mensagem "Tradução instalada!".
+6. **Deixe o idioma do jogo em English (Inglês)** (na Steam, botão direito no jogo → *Propriedades* → *Idioma*): a tradução entra no lugar do
+   inglês. As vozes não mudam.
 
-- **Para atualizar:** rode o programa da versão nova e escolha **1**.
-- **Para desinstalar:** rode o programa e escolha **2** (volta os arquivos originais). Outra opção é pedir à Steam para
-  *Verificar integridade dos arquivos*, que também volta o jogo ao inglês.
-- Se a Steam atualizar o jogo, pode ser preciso instalar a tradução de novo.
+**🐧 Linux e Steam Deck**
 
-Saves do jogo em inglês funcionam normalmente. A pasta do jogo na Steam se chama `SAOHF` e o executável é `SAOHF.exe`.
+1. No Deck, aperte o botão Steam, vá em *Energia* e em *Mudar para a área de trabalho*.
+2. Baixe o zip e extraia tudo numa pasta sua, fora da pasta do jogo.
+3. Abra o `instalar (Linux).sh` com dois toques e escolha *Executar*. Se nada abrir: botão direito no arquivo →
+   *Propriedades* → *Permissões* → marque *É executável*.
+4. Se o jogo não for achado, escolha a pasta dele na janela.
+
+**Já tem uma versão antiga?** É só abrir o instalador novo e escolher **1**, sem verificar nada na Steam antes. No fim, ele apaga a cópia
+que a versão antiga guardou, que não é mais necessária.
+
+**Para voltar ao original**, abra o instalador de novo e escolha **2**.
+
+- Saves do jogo em inglês funcionam normalmente.
 
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
-- O programa é um arquivo de texto (`.bat`/`.sh`) que você pode abrir e ler. Ele só altera os arquivos de texto, imagem e
-  vídeo da tradução e guarda os originais.
+- O instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
+- Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz.
+- A tradução **não mexe no `SAOHF.exe`**: só troca arquivos de dados.
+- Faça backup dos seus saves antes de instalar.
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O programa diz que não reconhece os arquivos | O jogo não é a versão atual da Steam, ou já tem outra tradução/mod aplicado. Verifique a integridade na Steam e rode de novo. |
-| Continua tudo em inglês | A tradução não foi instalada na pasta certa, ou a Steam restaurou os arquivos. Rode o programa de novo. |
-| Aparece outro idioma (chinês, japonês...) | O jogo não está em inglês. Troque o idioma para inglês. |
-| Algo em inglês depois de uma atualização do jogo | A atualização pode ter trocado os arquivos. Rode o programa de novo ou abra uma issue. |
-| Travamento ou tela preta | Abra uma issue informando onde aconteceu. |
+| O instalador não acha o jogo | O jogo está fora do lugar padrão. Escolha a pasta dele na janela que abrir. |
+| O instalador diz que o jogo tem um mod ou foi atualizado | A tradução entra inteira ou não entra. Confira os arquivos do jogo pela Steam (veja abaixo) e tente de novo. |
+| O jogo continua em inglês | A Steam conferiu ou atualizou os arquivos e tirou a tradução, ou a instalação não terminou. Instale de novo. |
+| O jogo aparece em outro idioma | O idioma do jogo na Steam não está em English (Inglês). |
+| Travamento ou tela preta | Abra uma issue dizendo onde aconteceu. Dá para voltar ao original pelo instalador. |
+
+**Conferir os arquivos do jogo:** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
+integridade dos arquivos*.
+
+Se a instalação parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
 
 ## 🐞 Achou um erro?
 
