@@ -21,12 +21,10 @@ fim desta página).*
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Criação de avatar](imagens/fotos/02.jpg) |
-| Tela de título | Criação de avatar |
-| ![Cena da história](imagens/fotos/03.jpg) | ![Menu principal e status](imagens/fotos/04.jpg) |
-| Cena da história | Menu principal e status |
-| ![Missão Hollow](imagens/fotos/11.jpg) | ![Árvore de habilidades](imagens/fotos/12.jpg) |
-| Missão Hollow | Árvore de habilidades |
+| ![Tela de título](imagens/fotos/01.jpg) | ![Cena da história](imagens/fotos/03.jpg) |
+| Tela de título | Cena da história |
+| ![Menu principal e status](imagens/fotos/04.jpg) | ![Missão Hollow](imagens/fotos/11.jpg) |
+| Menu principal e status | Missão Hollow |
 
 ## 📥 Download
 
