@@ -69,8 +69,7 @@ distribui o jogo.**
 
 - Pelo menos **1,5 GB livres** no disco do jogo durante a instalação. Depois ela ocupa uns 250 MB.
 
-Feita e testada no Windows, na compilação **3037448** da Steam (versão **1.0.28** do jogo). No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
-**ainda não foi testado**.
+Feita e testada no Windows, na compilação **3037448** da Steam (versão **1.0.28** do jogo). No Linux, o instalador foi testado numa cópia de teste.
 
 ## 💾 Instalação
 
